@@ -1,0 +1,23 @@
+# Local files and sensitive credentials
+.env
+node_modules/
+dist/
+coverage/
+.env.*
+*.local
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+serviceAccount*.json
+*firebase-adminsdk*.json
+credentials.json
+client_secret*.json
+token.json
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
